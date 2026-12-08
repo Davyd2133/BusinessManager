@@ -1,0 +1,337 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+  color: #202b3d;
+}
+
+button, input, select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+  border-radius: 8px;
+  padding: 11px 15px;
+  border: 1px solid #dfe5ef;
+  background: white;
+}
+
+button:hover {
+  opacity: 0.88;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+input, select {
+  padding: 12px;
+  border: 1px solid #dfe5ef;
+  border-radius: 8px;
+  background: white;
+  min-width: 0;
+}
+
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 250px;
+  flex-shrink: 0;
+  background: #17243d;
+  color: white;
+  padding: 30px 18px;
+  display: flex;
+  flex-direction: column;
+}
+
+.brand h2 {
+  font-size: 21px;
+  margin: 0;
+}
+
+.brand p {
+  color: #9eabc3;
+  font-size: 13px;
+  margin: 8px 0 40px;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sidebar nav button,
+.logout {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  background: transparent;
+  border: none;
+  color: #c5cee0;
+  text-align: left;
+  padding: 14px;
+}
+
+.sidebar nav button.active,
+.sidebar nav button:hover {
+  background: #2e4266;
+  color: white;
+}
+
+.logout {
+  margin-top: auto;
+}
+
+.content {
+  flex: 1;
+  min-width: 0;
+  padding: 35px;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.topbar h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.topbar p {
+  color: #7b879b;
+}
+
+.avatar {
+  background: #dce5ff;
+  color: #3554c9;
+  border-radius: 50%;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  font-weight: bold;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.card, .panel {
+  background: white;
+  padding: 24px;
+  border-radius: 14px;
+  border: 1px solid #e8edf5;
+  box-shadow: 0 4px 16px #14213d08;
+}
+
+.card p {
+  color: #758198;
+  font-size: 14px;
+}
+
+.card h2 {
+  font-size: 24px;
+  margin-bottom: 0;
+}
+
+.panel {
+  margin-bottom: 25px;
+}
+
+.panel h2 {
+  margin-top: 0;
+  font-size: 19px;
+}
+
+.chart {
+  height: 300px;
+  margin-top: 25px;
+}
+
+.form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  margin: 24px 0;
+}
+
+.form input,
+.form select {
+  flex: 1;
+}
+
+.primary {
+  background: #526ee8;
+  color: white;
+  border: none;
+  font-weight: 600;
+}
+
+.danger {
+  color: #d33b4b;
+}
+
+.search {
+  width: 100%;
+  max-width: 350px;
+  margin-bottom: 20px;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+th {
+  text-align: left;
+  background: #f8faff;
+  color: #748198;
+}
+
+th, td {
+  padding: 15px;
+  border-bottom: 1px solid #e9edf4;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.order-item {
+  display: flex;
+  width: 100%;
+  gap: 10px;
+}
+
+.order-item select {
+  flex: 3;
+}
+
+.order-item input {
+  flex: 1;
+  max-width: 120px;
+}
+
+.error {
+  background: #fee2e2;
+  color: #991b1b;
+  padding: 14px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.login-page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: #edf1fc;
+  padding: 20px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 40px;
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 18px 45px #14213d16;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.login-logo {
+  width: 58px;
+  height: 58px;
+  background: #526ee8;
+  color: white;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  font-weight: bold;
+  margin: auto;
+}
+
+.login-card h1 {
+  text-align: center;
+  margin: 0;
+  font-size: 26px;
+}
+
+.login-card p {
+  text-align: center;
+  color: #7b879b;
+  font-size: 14px;
+}
+
+@media (max-width: 1000px) {
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .app {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    padding: 18px;
+  }
+
+  .sidebar nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .sidebar nav button {
+    width: auto;
+  }
+
+  .content {
+    padding: 18px;
+  }
+
+  .form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .order-item {
+    flex-wrap: wrap;
+  }
+
+  .card {
+    padding: 15px;
+  }
+
+  .card h2 {
+    font-size: 18px;
+  }
+}
